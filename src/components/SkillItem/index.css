@@ -1,0 +1,24 @@
+.skill-item {
+  display: flex;
+  align-items: center;
+  width: 45%;
+  margin-bottom: 15px;
+}
+
+.skill-image {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.skill-name {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #f8fafc;
+  margin: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .skill-item {
+    width: 30%;
+  }
+}

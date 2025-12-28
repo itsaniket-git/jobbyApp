@@ -1,0 +1,35 @@
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.profile-img {
+  width: 50px;
+}
+
+.profile-name {
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+  color: #6366f1;
+}
+
+.profile-bio {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #7e858e;
+}
+
+.profile-failure-view,
+.profile-loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 150px;
+  background-color: #272727;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}

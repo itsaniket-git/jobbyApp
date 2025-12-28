@@ -1,0 +1,14 @@
+.employment-type-item {
+  margin-bottom: 10px;
+}
+
+.employment-type-input {
+  margin-right: 10px;
+}
+
+.employment-type-label {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #f8fafc;
+  cursor: pointer;
+}

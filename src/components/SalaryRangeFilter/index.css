@@ -1,0 +1,14 @@
+.salary-range-item {
+  margin-bottom: 10px;
+}
+
+.salary-range-input {
+  margin-right: 10px;
+}
+
+.salary-range-label {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #f8fafc;
+  cursor: pointer;
+}

@@ -1,0 +1,16 @@
+.similar-job-item {
+  background-color: #272727;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.similar-job-card {
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .similar-job-item {
+    margin-bottom: 0;
+  }
+}

@@ -1,0 +1,139 @@
+.jobs-container {
+  min-height: 90vh;
+  padding: 20px;
+}
+
+.jobs-content {
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.profile-and-filters-container {
+  width: 100%;
+}
+
+.search-input-and-jobs-container {
+  width: 100%;
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #64748b;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  max-width: 400px;
+}
+
+.search-input {
+  flex-grow: 1;
+  background-color: transparent;
+  border: none;
+  color: #f8fafc;
+  padding: 8px 16px;
+  outline: none;
+}
+
+.search-button {
+  background-color: #272727;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  outline: none;
+}
+
+.search-icon {
+  color: #f8fafc;
+  font-size: 16px;
+}
+
+.filters-section {
+  margin-bottom: 20px;
+}
+
+.filter-heading {
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  color: #f8fafc;
+}
+
+.filters-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.separator {
+  border: 1px solid #64748b;
+  margin: 20px 0;
+}
+
+.jobs-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.loader-container,
+.no-jobs-view,
+.jobs-failure-view {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+.no-jobs-img,
+.jobs-failure-img {
+  width: 100%;
+  max-width: 300px;
+}
+
+.no-jobs-heading,
+.jobs-failure-heading {
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 500;
+  color: #f8fafc;
+  margin-top: 20px;
+}
+
+.no-jobs-description,
+.jobs-failure-description {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #cbd5e1;
+  text-align: center;
+  max-width: 400px;
+}
+
+.retry-button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  margin-top: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-content {
+    flex-direction: row;
+    gap: 30px;
+  }
+
+  .profile-and-filters-container {
+    width: 30%;
+  }
+
+  .search-input-and-jobs-container {
+    width: 70%;
+  }
+}
